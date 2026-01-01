@@ -1,0 +1,5 @@
+f = open("names.txt", "r")
+string = f.readlines()
+f = open("output.txt","w")
+f.writelines(sorted(string))
+f.close()

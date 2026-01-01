@@ -1,0 +1,44 @@
+GENERICS :-
+-------------------
+java allows us to write
+1. Generics methods
+2. Generics classes
+3. Generics interfaces
+to handle different types of data without having the requirements write same code multiple times.
+
+**Try with multiple blocks:
+------------------------------
+In java it's possible to associate one try block with more than one catch blocks
+In each catch block you can decide to handle a separate type
+
+**Use of THROW keywords:
+-------------------------------
+throw keyword can be used with methods to pass on the exception to the calling function
+to handle it, instead of handling it in the method itself
+
+**use of THROWS keyword:
+--------------------------------------
+throws keyword is used to throw exception explicitly, and corresponding catch block should handle it.
+
+As Exception class is the parent class you can write like this throws new exception.
+
+ArthimeticException
+IndexOfBoundsException
+NullPointerException
+
+Every exception that u can see in java are direct descendants of either
+1. Exception class(checked Exception)
+2.RuntimeException class(unchecked Exception)
+
+**What is the difference b/w checked and unchecked Exceptions ?
+--> checked Exceptions :- complie -time exceptions are compile-time exceptions checked exceptions must be handled 
+--> unchecked Exceptions:- thrown otherwise the code will be not even compile
+Packages:
+-----------
+A java package is a collection of classes ,interfaces and sub-packages 
+Packages are used to group similar entities together, thus by providing a one-place access to the user.
+Examples of Packages:
+java. lang-->Contains all the classes and interfaces to run a java program
+java. util-->Contains the utility classes(Like collections classes such as HashMap, Array List , Hash set and Tree set etc, to provide general purpose programming utility user.
+java. sql-->contains the classes and interface to provide data base interaction (Databases such as MySQL, oracle, etc.)
+java. awt-->Contains classes and interfaces and sub-packages that are used to built simple desktop applications
